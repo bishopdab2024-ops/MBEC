@@ -1,0 +1,2537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Updated SEO Meta Tags for MEBC -->
+    <title>MEBC | Online Bible College</title>
+    <meta name="description" content="MEBC is an online bible college offering a 4-unit program for a Degree and Ministers License. Join our community and deepen your spiritual knowledge.">
+    <meta name="keywords" content="MEBC, Christian, Bible College, online college, Bible, Degree, Ministers License, faith, spiritual, theology, St. Louis">
+
+    <!-- Open Graph Protocol for Social Media Sharing -->
+    <meta property="og:title" content="MEBC | Online Bible College">
+    <meta property="og:description" content="MEBC is an online bible college offering a 4-unit program for a Degree and Ministers License. Join our community and deepen your spiritual knowledge.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://www.mebc.edu">
+    <meta property="og:image" content="https://i.postimg.cc/j5BH15d0/IMG-6683-2.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.postimg.cc/j5BH15d0/IMG-6683-2.jpg">
+    <script src="https://cdn.jsdelivr.net/npm/@google/generative-ai"></script>
+    <!-- Google Fonts & Font Awesome for icons -->
+   <link href="https://fonts.googleapis.com/css?family=Lora:400,400i,700,700i|Open+Sans:300,400,400i,700,700i&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* CSS variables for a consistent color palette */
+        :root {
+    --primary-color: #56A0D3; /* Purple */
+    --secondary-color: #ffffff; /* White */
+    --text-color: #333333; /* Dark Gray */
+    --background-color: #f4f4f4; /* Light Gray */
+    --dark-bg-color: #1a1a1a; /* Very Dark Gray */
+    --pink-bg-color: #56A0D3; /* Hot Pink */
+    --hover-color: #5900ff; /* Lighter Purple */
+    --carolina-blue: #56A0D3; /* Carolina Blue */
+}
+.mebc-heading {
+    font-size: 3.5em; /* Makes the font size large */
+    color: #56A0D3; /* Sets the color to Carolina Blue */
+    margin-bottom: 0.2em; /* Reduced space below the heading */
+}
+
+/* Add this new rule for the subtitle */
+.mebc-subtitle {
+    font-size: 1.5em; /* Adjust font size as needed */
+    color: #777; /* Example color, you can change this */
+    margin-top: 0; /* This removes the space above the subtitle, pulling it closer */
+}
+/*
+ * Updated and Corrected CSS
+ * This version ensures all elements are fully responsive,
+ * fit the device screen, and do not overflow.
+ */
+
+/* New CSS for the Requested Changes */
+
+.mebc-title {
+    text-align: center;
+    color: var(--carolina-blue);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.mebc-subheading {
+    text-align: center;
+}
+
+.carolina-blue-text {
+    color: var(--carolina-blue);
+}
+
+/* Application Form Modal Styles */
+.form-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('https://i.postimg.cc/P5PJsxh5/76029217eb7c3705fd4031275d735414.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s;
+}
+
+.form-modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.form-modal {
+    background: var(--secondary-color);
+    border-radius: 15px;
+    padding: 2rem 2.5rem;
+    max-width: 400px;
+    width: 95vw;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    text-align: center;
+    position: relative;
+}
+
+.form-modal h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.form-modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.form-modal input,
+.form-modal select,
+.form-modal textarea {
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.form-modal button[type="submit"] {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    border-radius: 9999px;
+    padding: 0.75rem 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-modal button[type="submit"]:hover {
+    background: var(--hover-color);
+}
+
+.form-modal .close-form-modal {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.thank-you-message {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    margin: 2rem 0;
+}
+
+/* Global and base styling, using Inter font for a modern look */
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+/* --- General Button Styles with modern rounded design --- */
+.cta-button {
+    background-color: transparent;
+    border: 2px solid var(--secondary-color);
+    color: var(--secondary-color);
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border-radius: 9999px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+.cta-button:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.pink-button {
+    background-color: var(--pink-bg-color);
+    border: 2px solid var(--pink-bg-color);
+    color: var(--secondary-color);
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    border-radius: 9999px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+.pink-button:hover {
+    background-color: var(--hover-color);
+    border-color: var(--hover-color);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.cta-button:disabled,
+.pink-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Modal and Popup Styling */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal {
+    background-color: var(--secondary-color);
+    padding: 2rem;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 90%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    transform: scale(0.95);
+    transition: transform 0.3s ease;
+}
+
+.modal-overlay.active .modal {
+    transform: scale(1);
+}
+
+.modal h2 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+.modal .modal-content {
+    margin: 1.5rem 0;
+    line-height: 1.8;
+    font-size: 1.1rem;
+}
+
+.modal .modal-content blockquote {
+    font-style: italic;
+    border-left: 4px solid var(--pink-bg-color);
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.modal-buttons button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.modal-buttons button:hover {
+    background-color: var(--hover-color);
+    transform: translateY(-2px);
+}
+
+.copy-message {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    z-index: 4000;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.copy-message.show {
+    opacity: 1;
+}
+
+/* --- Header Styling (fixed to top) --- */
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background-color: var(--secondary-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.logo img {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 700;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: var(--primary-color);
+    bottom: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.hamburger-menu {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--primary-color);
+}
+
+/* --- Floating Chatbot Button & Modal --- */
+.floating-chat-button {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    z-index: 1000;
+}
+
+.floating-chat-button:hover {
+    transform: scale(1.1);
+    background-color: var(--hover-color);
+}
+
+.chat-modal {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 90%;
+    max-width: 400px;
+    height: 70%;
+    max-height: 600px;
+    background-color: var(--secondary-color);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 1001;
+}
+
+.chat-header {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+}
+
+.chat-header h3 {
+    margin: 0;
+}
+
+.chat-close-btn {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.chat-close-btn:hover {
+    transform: rotate(90deg);
+}
+
+.chat-body {
+    flex-grow: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.message {
+    max-width: 80%;
+    padding: 0.75rem 1rem;
+    border-radius: 15px;
+    word-wrap: break-word;
+}
+
+.user-message {
+    background-color: var(--pink-bg-color);
+    color: var(--secondary-color);
+    align-self: flex-end;
+    border-bottom-right-radius: 5px;
+}
+
+.ai-message {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    align-self: flex-start;
+    border-bottom-left-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.ai-message.loading-message {
+    font-style: italic;
+    color: #777;
+}
+
+.chat-input-area {
+    padding: 1rem;
+    border-top: 1px solid #ddd;
+    display: flex;
+    background-color: var(--secondary-color);
+}
+
+.chat-input-area input {
+    flex-grow: 1;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 9999px;
+    margin-right: 0.5rem;
+    font-family: inherit;
+}
+
+.chat-input-area button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.chat-input-area button:hover {
+    background-color: var(--hover-color);
+}
+
+/* --- Hero Section & Carousel (full viewport height) --- */
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    margin-top: 80px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--secondary-color);
+    text-align: center;
+    transition: opacity 1s ease-in-out;
+    opacity: 0;
+    transform: scale(1.1);
+}
+
+.carousel-slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.slide-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.slide-content h1 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.slide-content p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    margin-bottom: 2rem;
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: clamp(2rem, 6vw, 3rem);
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 10;
+}
+
+.carousel-arrow:hover {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-arrow.prev {
+    left: 20px;
+}
+
+.carousel-arrow.next {
+    right: 20px;
+}
+
+/* --- Main Content Sections Styling --- */
+.main-content {
+    padding-top: 80px;
+    padding-bottom: 2rem;
+}
+
+.section-padding {
+    padding: 4rem 2rem;
+    border-radius: 20px;
+    margin-bottom: 2rem;
+}
+
+.god-has-more {
+    text-align: center;
+    background-color: var(--dark-bg-color);
+    color: var(--secondary-color);
+}
+
+.god-has-more h2 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    margin-bottom: 1rem;
+}
+
+.god-has-more p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.we-help-you {
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.we-help-you h3 {
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    color: var(--pink-bg-color);
+}
+
+.we-help-you p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.features-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: var(--secondary-color);
+    gap: 2rem;
+    text-align: center;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 200px;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.feature-item i {
+    font-size: 2.5rem;
+    color: var(--pink-bg-color);
+    margin-bottom: 1rem;
+}
+
+.statistics-section {
+    text-align: center;
+    background-color: var(--dark-bg-color);
+    color: var(--secondary-color);
+}
+
+.statistics-section h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 2rem;
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    flex: 1 1 200px;
+}
+
+.stat-item .icon {
+    font-size: 4rem;
+    color: var(--pink-bg-color);
+}
+
+.stat-item .number {
+    font-size: clamp(2rem, 5vw, 2.5rem);
+    font-weight: 700;
+    margin: 0.5rem 0;
+}
+
+/* Updated Program Section for better screen fit and larger cards */
+.program-container {
+    display: grid;
+    gap: 2rem;
+    padding: 2rem 5%;
+    /* * *** FIX: Changed the minimum card width to a smaller value (250px)
+     * to prevent overflow on small mobile screens. This ensures the cards
+     * will always fit the screen. ***
+     */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.program-card {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--primary-color);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+}
+
+.program-card::before {
+    content: '';
+    position:absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(to right, var(--pink-bg-color), var(--primary-color));
+    z-index: 1;
+}
+
+
+.program-card .title-box {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.program-card h4 {
+    font-size: 1.5rem;
+    margin: 2rem 0 0.5rem;
+    color: var(--pink-bg-color);
+    text-transform: uppercase;
+}
+
+.program-card h3 {
+    font-size: 2rem;
+    margin: 0.5rem 0 1rem 0;
+    color: var(--primary-color);
+}
+
+.program-card .tuition {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--dark-bg-color);
+    margin-bottom: 1.5rem;
+}
+
+.program-card ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-top: 1rem;
+    width: 100%;
+}
+
+.program-card ul li {
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+}
+
+.program-card ul li i {
+    margin-right: 0.75rem;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+/* Testimonial Section */
+.testimonials {
+    background-color: var(--dark-bg-color);
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+.testimonial-carousel {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.testimonial-slides {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    transform: translateX(0);
+}
+
+.testimonial-slide {
+    flex-shrink: 0;
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.testimonial-slide img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 4px solid var(--pink-bg-color);
+}
+
+.testimonial-slide blockquote {
+    font-style: italic;
+    margin: 0;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    max-width: 90%;
+    flex-grow: 1;
+}
+
+.testimonial-slide cite {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+.testimonial-arrows {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    padding: 0 1rem;
+}
+
+.testimonial-arrows button {
+    background: none;
+    border: none;
+    color: var(--secondary-color);
+    font-size: 2rem;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.testimonial-arrows button:hover {
+    opacity: 1;
+}
+
+/* Footer Styling */
+.site-footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 3rem 5%;
+    text-align: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.footer-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem 2rem;
+    margin-bottom: 2rem;
+    list-style: none;
+    padding: 0;
+}
+.mebc-heading {
+  font-size: 3.5em; /* Makes the font size large */
+  color: #56A0D3; /* Sets the color to Carolina Blue */
+  margin-bottom: 0; /* REMOVE all space below the heading */
+}
+
+/* This is the key part to make it work correctly with your HTML structure */
+.section h3 {
+  font-size: 1.5em; /* Adjust this value as needed */
+  color: #777; /* Sets the color for the subtitle */
+  margin-top: 0; /* REMOVE all space above the subtitle */
+}
+.footer-links a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 700;
+    transition: text-decoration 0.2s ease;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.social-icons a {
+    color: var(--secondary-color);
+    font-size: 1.5rem;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+.contact-info {
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 1rem;
+}
+
+.contact-info p {
+    margin: 0.5rem 0;
+}
+
+/* Google Maps Section */
+.map-section {
+    padding: 2rem;
+    background-color: var(--background-color);
+}
+
+.map-container {
+    width: 100%;
+    height: 400px;
+    min-height: 250px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+@media (max-width: 768px) {
+    .map-container {
+        height: 300px;
+    }
+}
+
+/* === Mission & Vision Section Styling === */
+.mission-section {
+    padding: 4rem 5%;
+    background-color: var(--secondary-color);
+    text-align: center;
+    border-radius: 20px;
+    margin: 2rem auto;
+    max-width: 1200px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mission-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+}
+
+.mission-content h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.mission-content p {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.8;
+}
+
+/* Responsive image for mission section */
+.mission-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    margin: 0 auto;
+}
+
+.mission-content p strong {
+    color: var(--pink-bg-color);
+}
+
+.founder-info {
+    font-style: italic;
+    color: #777;
+    margin-top: 1.5rem;
+    font-size: 1rem;
+}
+
+/* For larger screens, align content left */
+@media (min-width: 768px) {
+    .mission-content {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .mission-left,
+    .mission-right {
+        flex: 1;
+    }
+}
+
+/* Media Queries for Mobile Responsiveness */
+@media (max-width: 768px) {
+    .nav-links {
+        max-height: 0;
+        overflow: hidden;
+        flex-direction: column;
+        position: absolute;
+        top: 110px;
+        left: 0;
+        width: 100%;
+        background-color: var(--secondary-color);
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        padding: 0;
+        transition: max-height 0.5s ease-out, padding 0.5s ease-out;
+    }
+
+    .nav-links.active {
+        max-height: 250px;
+        padding: 1rem 0;
+    }
+
+    .nav-links li {
+        opacity: 0;
+        transform: translateY(-20px);
+        transition: opacity 0.4s ease-out, transform 0.4s ease-out;
+    }
+
+    .nav-links.active li {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .nav-links.active li:nth-child(1) {
+        transition-delay: 0.1s;
+    }
+
+    .nav-links.active li:nth-child(2) {
+        transition-delay: 0.2s;
+    }
+
+    .nav-links.active li:nth-child(3) {
+        transition-delay: 0.3s;
+    }
+
+    .nav-links.active li:nth-child(4) {
+        transition-delay: 0.4s;
+    }
+
+    .nav-links a {
+        padding: 0.75rem 1rem;
+        text-align: center;
+        width: 100%;
+        border-bottom: 1px solid #eee;
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+
+    .floating-chat-button {
+        bottom: 1rem;
+        right: 1rem;
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    .chat-modal {
+        bottom: 1rem;
+        right: 1rem;
+        max-width: 95%;
+        height: 80%;
+    }
+}
+    </style>
+</head>
+<body>
+    <!-- Main Header -->
+    <header class="site-header">
+        <a href="#" class="logo">
+            <img src="https://i.postimg.cc/vT2y3r4L/IMG-6683-2.jpg" alt="MEBC Logo">
+        </a>
+      <div class="college-title-container">
+    <div class="college-title-container">
+    <h1 class="college-heading">
+        Missouri Eastern Bible
+    College </h1>
+</div>
+</div>
+        <nav class="main-nav">
+            <ul class="nav-links">
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#program">Program</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li>
+                    <a href="#contact" id="open-contact-form-nav">Contact</a>
+                </li>
+            </ul>
+            <!-- Contact Thank You Modal -->
+            <div class="modal-overlay" id="contact-thankyou-modal" style="z-index:4000;">
+                <div class="modal">
+                    <h2>Thank You!</h2>
+                    <div class="modal-content">
+                        <p>Your message has been sent. We appreciate your interest and will get back to you soon.</p>
+                    </div>
+                    <div class="modal-buttons">
+                        <button id="close-contact-thankyou-modal">Close</button>
+                    </div>
+                </div>
+            </div>
+            <style>
+                .contact-loading-spinner {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin-top: 1.5rem;
+                    margin-bottom: 1rem;
+                }
+                .contact-loading-spinner .spinner {
+                    border: 4px solid #eee;
+                    border-top: 4px solid var(--primary-color);
+                    border-radius: 50%;
+                    width: 32px;
+                    height: 32px;
+                    animation: spin 1s linear infinite;
+                    margin-right: 0.75rem;
+                }
+                @keyframes spin {
+                    0% { transform: rotate(0deg);}
+                    100% { transform: rotate(360deg);}
+                }/* This container holds the entire phrase and will center it */
+.college-title-container {
+    display: flex; /* Use Flexbox for easy alignment */
+    justify-content: center; /* This centers the content horizontally */
+    align-items: center;
+    width: 100%; /* Ensure it spans the full width */
+}
+
+/* This is the container that centers all the text */
+.college-title-container {
+    text-align: center;
+    padding: 0 1rem;
+}
+
+/* Styles for the top line ("Missouri Eastern Bible") */
+.college-heading {
+    /* Ensures this element takes its own full line */
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /* Explicitly set margins to zero to remove extra space */
+    margin: 0;
+}
+
+/* Styles for the bottom line ("College") */
+.college-subtitle {
+    /* Ensures this element also takes its own full line */
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /* Add a small margin to separate it from the top line */
+    margin: 0.2rem 0;
+}
+            </style>
+            <script>
+                // Setup for the Contact form modal from nav
+                document.addEventListener('DOMContentLoaded', function() {
+                    const openContactNav = document.getElementById('open-contact-form-nav');
+                    const contactModal = document.getElementById('contact-modal-overlay');
+                    const closeContactBtn = document.getElementById('close-contact-modal');
+                    const contactForm = document.getElementById('contact-form');
+                    const submitBtn = document.getElementById('contact-submit-btn');
+                    const thankYouModal = document.getElementById('contact-thankyou-modal');
+                    const closeThankYouBtn = document.getElementById('close-contact-thankyou-modal');
+
+                    if (openContactNav && contactModal && closeContactBtn && contactForm && submitBtn && thankYouModal && closeThankYouBtn) {
+                        openContactNav.addEventListener('click', function(e) {
+                            e.preventDefault();
+                            contactModal.classList.add('active');
+                            document.body.style.overflow = 'hidden';
+                        });
+                        closeContactBtn.addEventListener('click', function() {
+                            contactModal.classList.remove('active');
+                            document.body.style.overflow = '';
+                        });
+                        contactModal.addEventListener('click', function(e) {
+                            if (e.target === contactModal) {
+                                contactModal.classList.remove('active');
+                                document.body.style.overflow = '';
+                            }
+                        });
+                        contactForm.addEventListener('submit', function(e) {
+                            e.preventDefault();
+                            // Show loading spinner
+                            let spinnerDiv = document.createElement('div');
+                            spinnerDiv.className = 'contact-loading-spinner';
+                            spinnerDiv.innerHTML = '<div class="spinner"></div>Sending...';
+                            contactForm.appendChild(spinnerDiv);
+                            submitBtn.disabled = true;
+                            setTimeout(function() {
+                                // Remove spinner, close modal, show thank you popup
+                                spinnerDiv.remove();
+                                contactModal.classList.remove('active');
+                                thankYouModal.classList.add('active');
+                                document.body.style.overflow = 'hidden';
+                                contactForm.reset();
+                                submitBtn.disabled = false;
+                            }, 1800);
+                        });
+                        closeThankYouBtn.addEventListener('click', function() {
+                            thankYouModal.classList.remove('active');
+                            document.body.style.overflow = '';
+                        });
+                        thankYouModal.addEventListener('click', function(e) {
+                            if (e.target === thankYouModal) {
+                                thankYouModal.classList.remove('active');
+                                document.body.style.overflow = '';
+                            }
+                        });
+                    }
+                });
+            </script>
+        </nav>
+        <button class="hamburger-menu" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- Floating Chatbot Button -->
+    <button class="floating-chat-button" id="open-chat-btn" aria-label="Open Chatbot">
+        <i class="fas fa-comment-dots"></i>
+    </button>
+    
+    <!-- Chatbot Modal -->
+    <div class="chat-modal" id="chat-modal">
+        <div class="chat-header">
+            <h3>Chat with us</h3>
+            <button class="chat-close-btn" id="close-chat-btn" aria-label="Close Chat">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chat-body" id="chat-body">
+            <div class="message ai-message">Hello! How can I assist you today?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Type a message..." aria-label="Chat input">
+            <button id="chat-send-btn" aria-label="Send message">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Welcome Message Modal (will be shown on page load) -->
+    <div class="modal-overlay" id="welcome-modal-overlay">
+        <div class="modal">
+            <h2>Welcome to Missouri Eastern Bible College 
+                </h2>
+            <div class="modal-content">
+                <div class="founder-image-circle" style="margin: 0 auto 1.5rem auto;">
+                    <img src="https://i.postimg.cc/j5BH15d0/IMG-6683-2.jpg" alt="Founder Dr. David Etuk" />
+                </div>
+                <p>A message from our founder:</p>
+                <blockquote>"It is our deepest joy to welcome you to the Missouri Eastern Bible College. We believe God has a unique plan for your life and ministry, and we are excited to partner with you in that journey. Our mission is to equip faith men and women for the work of ministry in the church, the home, and the marketplace by teaching the uncompromised Word of Faith."</blockquote>
+                <p>— Founder, Dr. David Etuk</p>
+            </div>
+            <style>
+                .founder-image-circle {
+                    width: 80px;
+                    height: 80px;
+                    border-radius: 50%;
+                    overflow: hidden;
+                    box-shadow: 0 2px 8px rgba(160,32,240,0.15);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+                .founder-image-circle img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                    display: block;
+                }
+                @media (min-width: 480px) {
+                    .founder-image-circle {
+                        width: 100px;
+                        height: 100px;
+                    }
+                }
+                @media (min-width: 768px) {
+                    .founder-image-circle {
+                        width: 120px;
+                        height: 120px;
+                    }
+                </style>
+                <div class="modal-buttons">
+                    <button id="close-welcome-modal">Continue</button>
+                </div>
+                <script>
+                    // Auto-close welcome modal after 10 seconds if not closed manually
+                    document.addEventListener('DOMContentLoaded', function() {
+                        var welcomeModal = document.getElementById('welcome-modal-overlay');
+                        var closeWelcomeBtn = document.getElementById('close-welcome-modal');
+                        if (welcomeModal && closeWelcomeBtn) {
+                            var timer = setTimeout(function() {
+                                if (welcomeModal.classList.contains('active')) {
+                                    welcomeModal.classList.remove('active');
+                                    // Show scripture modal after welcome closes
+                                    var scriptureModal = document.getElementById('scripture-modal-overlay');
+                                    if (scriptureModal) {
+                                        scriptureModal.classList.add('active');
+                                    }
+                                    document.body.style.overflow = 'hidden';
+                                }
+                            }, 10000); // 10 seconds
+
+                            closeWelcomeBtn.addEventListener('click', function() {
+                                clearTimeout(timer);
+                            });
+                        }
+                    });
+                </script>
+        </div>
+    </div>
+
+    <!-- Daily Scripture Modal (will be shown after welcome message) -->
+    <div class="modal-overlay" id="scripture-modal-overlay">
+        <div class="modal">
+            <h2>Daily Scripture</h2>
+            <div class="modal-content">
+                <p id="scripture-text"></p>
+                <p id="scripture-verse"></p>
+            </div>
+            <script>
+                // Array of daily scriptures
+                const scriptures = [
+                    {
+                        text: '"For I know the plans I have for you,” declares the Lord, “plans to prosper you and not to harm you, plans to give you hope and a future."',
+                        verse: 'Jeremiah 29:11'
+                    },
+                    {
+                        text: '"Trust in the Lord with all your heart and lean not on your own understanding;"',
+                        verse: 'Proverbs 3:5'
+                    },
+                    {
+                        text: '"I can do all things through Christ who strengthens me."',
+                        verse: 'Philippians 4:13'
+                    },
+                    {
+                        text: '"The Lord is my shepherd; I shall not want."',
+                        verse: 'Psalm 23:1'
+                    },
+                    {
+                        text: '"But seek first his kingdom and his righteousness, and all these things will be given to you as well."',
+                        verse: 'Matthew 6:33'
+                    },
+                    {
+                        text: '"Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go."',
+                        verse: 'Joshua 1:9'
+                    },
+                    {
+                        text: '"Come to me, all you who are weary and burdened, and I will give you rest."',
+                        verse: 'Matthew 11:28'
+                    }
+                ];
+
+                // Pick scripture based on the day (changes every 24 hours)
+                function getDailyScripture() {
+                    const now = new Date();
+                    // Get days since epoch
+                    const daysSinceEpoch = Math.floor(now.getTime() / (1000 * 60 * 60 * 24));
+                    const index = daysSinceEpoch % scriptures.length;
+                    return scriptures[index];
+                }
+
+                // Set scripture text and verse
+                document.addEventListener('DOMContentLoaded', function() {
+                    const scripture = getDailyScripture();
+                    document.getElementById('scripture-text').textContent = scripture.text;
+                    document.getElementById('scripture-verse').textContent = scripture.verse;
+                });
+            </script>
+            <div class="modal-buttons">
+                <button id="copy-scripture-btn"><i class="fas fa-copy"></i> Copy</button>
+                <button id="share-scripture-btn"><i class="fas fa-share-alt"></i> Share</button>
+                <button id="close-scripture-modal">Close</button>
+            </div>
+        </div>
+    </div>
+    <div class="copy-message" id="copy-message">Copied to clipboard!</div>
+
+
+    <!-- Enrollment Form Modal -->
+    <div class="form-modal-overlay" id="enrollment-modal-overlay">
+        <div class="form-modal">
+            <button class="close-form-modal" id="close-enrollment-modal" aria-label="Close Form"><i class="fas fa-times"></i></button>
+            <h2 id="enrollment-form-title">Enroll Now</h2>
+            <p id="enrollment-form-subtitle">Fill out the form below to begin your spiritual journey with MEBC.</p>
+            <form id="enrollment-form">
+                <input type="text" id="enrollment-name" placeholder="Your Full Name" required>
+                <input type="email" id="enrollment-email" placeholder="Your Email" required>
+                <select id="enrollment-program" required>
+                    <option value="" disabled selected>Select Your Program</option>
+                    <option value="unit1">Unit 1: A Sure Foundation </option>
+                    <option value="unit2">Unit 2: The Holy Spirit</option>
+                    <option value="unit3">Unit 3: The Living Word</option>
+                    <option value="unit4">Unit 4: Faith in Action</option>
+                </select>
+                <button type="submit" id="enrollment-submit-btn">Submit Application</button>
+            </form>
+            <p class="thank-you-message" id="enrollment-thank-you" style="display: none;">Thank you for your application! We will be in touch shortly.</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section with Carousel -->
+        <section class="hero-carousel" id="home">
+            <div class="carousel-container">
+                <div class="carousel-slide active" style="background-image: url('https://i.postimg.cc/j5BH15d0/IMG-6683-2.jpg');">
+                    <div class="slide-content">
+                        <h1>Missouri Eastern Bible College</h1>
+                        <p>A journey of faith and knowledge through our flexible online bible program.</p>
+                        <a href="#about" class="cta-button">Learn More</a>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('https://i.postimg.cc/P5PJsxh5/76029217eb7c3705fd4031275d735414.jpg');">
+                    <div class="slide-content">
+                        <h1>Deepen Your Spiritual Knowledge</h1>
+                        <p>Study at your own pace and earn your Degree and Ministers License.</p>
+                        <a href="#program" class="pink-button">Our Programs</a>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('https://i.postimg.cc/d3L2z6SW/ad41f95443202cb1b7f539e296683099.jpg');">
+                    <div class="slide-content">
+                        <h1>Join Our Community</h1>
+                        <p>Connect with a supportive community from around the world.</p>
+                        <a href="#testimonials" class="cta-button">See Stories</a>
+                    </div>
+                </div>
+            </div>https://
+            <button class="carousel-arrow prev" aria-label="Previous Slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="carousel-arrow next" aria-label="Next Slide"><i class="fas fa-chevron-right"></i></button>
+        </section>
+
+        <!-- God Has More Section -->
+        <section class="section-padding god-has-more" id="about">
+           <section class="section">
+
+<section class="section">
+  <h1 class="mebc-heading">MEBC</h1>
+  <h3>Your path to a deeper calling</h3>
+</section>
+
+            <p>Our online bible college is founded on the belief that God has a grand, beautiful plan for every life. We are here to help you unlock the potential and blessings He has prepared for you.</p>
+        </section>
+
+             <section class="section-padding we-help-you">
+    <h3>We're here to help you grow.</h3>
+    <p class="we-help-you-caption">Through our structured units, community forums, and supportive mentorship, we are committed to helping you deepen your relationship with God and find true fulfillment.</p>
+</section>
+
+<style>
+    /* New CSS rule for the specific paragraph text */
+    .we-help-you h3 {
+        color:  #99BADD; /* Black */
+    }
+
+    .we-help-you-caption {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        color: #000000; /* Carolina Blue */
+    }
+</style>
+
+
+        <section class="mission-section">
+    <div class="mission-content">
+        <div class="mission-left">
+    <!-- Vision Frame -->
+                <div class="vision-image-frame">
+                    <h3 class="frame-header vision-title">Vision</h3>
+                    <img src="https://i.postimg.cc/sxV8SkxM/9324f7952f909c17a594eec8c7a79d67.png" alt="MEBC Vision Image" class="vision-image">
+                    <p class="vision-image-caption">Our Vision is to transforming lives, training leaders, revealing purpose, and changing the world through the Word of God.</p>
+                </div>
+            </div>
+                <!-- Mission Frame -->
+                <div class="mission-image-frame">
+                    <h3 class="frame-header">Mission</h3>
+                    <img src="https://i.postimg.cc/05wrHhVT/6c4fc8fc0c1ae400d69e8ce8add0190d.png" alt="MEBC Mission Image" class="mission-image">
+                    <p class="mission-image-caption">Our mission is to equip faith men and women for the work of ministry in the church, the home, and the marketplace by teaching the uncompromised Word of Faith.</p>
+                </div>
+                
+            <style>
+                .frame-header {
+                    margin-bottom: 1rem;
+                    font-size: 1.3rem;
+                    color: #56A0D3;
+                    font-weight: bold;
+                    letter-spacing: 1px;
+                }
+                .vision-title {
+                    color: var(--pink-bg-color);
+                }
+                .mission-image-frame,
+                .vision-image-frame {
+                    margin-bottom: 2rem;
+                    text-align: center;
+                    background: #faf9ff;
+                    border-radius: 14px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+                    padding: 1.5rem 1rem 1.5rem 1rem;
+                }
+                .mission-image,
+                .vision-image {
+                    max-width: 100%;
+                    height: auto;
+                    display: block;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+                    margin: 0 auto;
+                }
+                .mission-image-caption,
+                .vision-image-caption {
+                    font-size: 1rem;
+                    color: #555;
+                    margin-top: 0.75rem;
+                    margin-bottom: 0;
+                }
+                @media (min-width: 768px) {
+                    .mission-image-frame,
+                    .vision-image-frame {
+                        margin-bottom: 2.5rem;
+                    }
+                }
+         /* Updated Program Section for better screen fit and larger cards */
+.program-container {
+    display: grid;
+    gap: 2rem;
+    padding: 2rem 5%;
+    /* Increased the minimum card width to 280px to prevent them from
+       looking too small, while allowing them to fill the space. */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.program-card {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 2px solid var(--primary-color);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    /* This Flexbox setup is key for the layout */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+}
+
+.program-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 10px;
+    background: linear-gradient(to right, var(--pink-bg-color), var(--primary-color));
+    z-index: 1;
+}
+
+.program-card .title-box {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.program-card i {
+    font-size: 4rem;
+    color: var(--pink-bg-color);
+    margin-bottom: 0.5rem; /* Add some space below the icon */
+}
+
+.program-card h3 {
+    font-size: 1.5rem;
+    margin: 1rem 0 0.5rem;
+    color: var(--pink-bg-color);
+    text-transform: uppercase;
+}
+
+.program-card p.tuition {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--dark-bg-color);
+    margin-bottom: 1rem;
+}
+
+.pink-button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--pink-bg-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    margin-top: auto; /* This pushes the button to the bottom of the card */
+}
+
+.pink-button:hover {
+    background-color: #ff5e70;
+}   </style>
+</section>
+       
+        <!-- Four Unit Program Section -->
+        <section class="section-padding three-year-program" id="program">
+            <h2 style=#56A0D3; >Our Degree & Ministers License Program</h2>
+            <p>Our program is designed to guide you through a transformative journey of faith, knowledge, and service. Each unit is approximately 12 weeks, with 4 units required for the degree.</p>
+            <div class="program-container">
+                <!-- Unit 1 Card -->
+                <div class="program-card">
+                    <div class="title-box">Unit 1</div>
+                    <i class="fas fa-book-open" style="font-size: 4rem; color: var(--pink-bg-color);"></i>
+                    <h3>A Sure Foundation</h3>
+                    <p class="tuition">$500 Per Unit</p>
+                
+                    <a href="#" class="pink-button open-enrollment-modal">Enroll Now</a>
+                </div>
+                <!-- Unit 2 Card -->
+                <div class="program-card">
+                    <div class="title-box">Unit 2</div>
+                    <i class="fas fa-cross" style="font-size: 4rem; color: var(--pink-bg-color);"></i>
+                    <h3>The Holy Spirit</h3>
+                    <p class="tuition">$500 Per Unit</p>
+                    <a href="#" class="pink-button open-enrollment-modal">Enroll Now</a>
+                </div>
+                <!-- Unit 3 Card -->
+                <div class="program-card">
+                    <div class="title-box">Unit 3</div>
+                    <i class="fas fa-users" style="font-size: 4rem; color: var(--pink-bg-color);"></i>
+                    <h3>The Living Word</h3>
+                    <p class="tuition">$500 Per Unit</p>
+                    <a href="#" class="pink-button open-enrollment-modal">Enroll Now</a>
+                </div>
+                <!-- Unit 4 Card -->
+                <div class="program-card">
+                    <div class="title-box">Unit 4</div>
+                    <i class="fas fa-graduation-cap" style="font-size: 4rem; color: var(--pink-bg-color);"></i>
+                    <h3>Faith in Action </h3>
+                    <p class="tuition">$500 Per Unit</p>
+                    <a href="#" class="pink-button open-enrollment-modal">Enroll Now</a>
+                </div>
+            </div>
+        </section>
+
+<style>
+   /* New CSS for Testimonial Section */
+.testimonials h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #99BADD; /* Carolina Blue */
+}
+
+.testimonial-carousel {
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    padding-bottom: 2rem; /* Add padding for a better visual */
+}
+
+.testimonial-slides {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;
+    gap: 2rem;
+    padding: 1rem 0; /* Add padding for a clean look */
+}
+
+.testimonial-slide {
+    flex-shrink: 0;
+    width: 100%;
+    scroll-snap-align: center;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+}
+
+.testimonial-slide img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 4px solid var(--pink-bg-color);
+}
+
+.testimonial-slide blockquote {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin: 0;
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    max-width: 90%;
+    flex-grow: 1;
+}
+
+.testimonial-slide cite {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 700;
+}
+
+/* Hide scrollbar for a cleaner look */
+.testimonial-slides::-webkit-scrollbar {
+    display: none;
+}
+
+.testimonial-slides {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+}
+</style>
+
+<script>
+ // New JavaScript for auto-scrolling Testimonial Carousel
+document.addEventListener('DOMContentLoaded', function() {
+    const slidesContainer = document.querySelector('.testimonial-slides');
+    const slides = document.querySelectorAll('.testimonial-slide');
+    let currentIndex = 0;
+    let autoScrollInterval;
+
+    const scrollToNext = () => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        const scrollPosition = slides[currentIndex].offsetLeft;
+        slidesContainer.scrollTo({
+            left: scrollPosition,
+            behavior: 'smooth'
+        });
+    };
+
+    const startAutoScroll = () => {
+        autoScrollInterval = setInterval(scrollToNext, 5000); // Scrolls every 5 seconds
+    };
+
+    const resetAutoScroll = () => {
+        clearInterval(autoScrollInterval);
+        startAutoScroll();
+    };
+
+    // Listen for manual scroll events to reset the timer
+    slidesContainer.addEventListener('scroll', () => {
+        resetAutoScroll();
+    }, {
+        passive: true
+    });
+
+    // Start the automatic scroll
+    startAutoScroll();
+});
+</script>
+    
+    <!-- Contact Form Modal -->
+    <div class="form-modal-overlay" id="contact-modal-overlay">
+        <div class="form-modal">
+            <button class="close-form-modal" id="close-contact-modal" aria-label="Close Form"><i class="fas fa-times"></i></button>
+            <h2>Contact Us</h2>
+            <p>Fill out the form below to get in touch with our team.</p>
+            <form id="contact-form">
+                <input type="text" id="contact-name" placeholder="Your Name" required>
+                <input type="email" id="contact-email" placeholder="Your Email" required>
+                <textarea id="contact-message" placeholder="Your Message" rows="4" required></textarea>
+                <button type="submit" id="contact-submit-btn">Send Message</button>
+            </form>
+            <p class="thank-you-message" id="contact-thank-you" style="display: none;">Thank you for your message!</p>
+        </div>
+    </div>
+    <style>
+    .bio-container {
+        font-family: 'Helvetica Neue', Arial, sans-serif;
+        color: #333;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 40px auto; /* Increased margin for better spacing */
+        padding: 20px;
+        text-align: center; /* Center content within the container */
+        background-color: #f9f9f9; /* Light background */
+        border-radius: 8px; /* Slightly rounded corners for the container */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Subtle shadow */
+        overflow: hidden; /* Important for animations */
+    }
+    .bio-container h2 {
+        font-size: 2.2em;
+        color: #1a1a1a;
+        margin-bottom: 15px;
+        opacity: 0; /* Start hidden for animation */
+        transform: translateY(20px); /* Start slightly below */
+        transition: opacity 0.8s ease-out, transform 0.8s ease-out; /* Animation */
+    }
+    .bio-container p {
+        font-size: 1.1em;
+        margin-bottom: 1em;
+        opacity: 0; /* Start hidden for animation */
+        transform: translateY(20px); /* Start slightly below */
+        transition: opacity 0.8s ease-out 0.2s, transform 0.8s ease-out 0.2s; /* Delayed animation */
+    }
+    .bio-image-frame {
+        width: 150px; /* Size of the frame */
+        height: 150px;
+        border-radius: 50%; /* Makes it a circle */
+        overflow: hidden; /* Hides image edges outside the circle */
+        margin: 0 auto 25px auto; /* Center and add space below */
+        border: 5px solid #007bff; /* Blue border for the frame */
+        box-shadow: 0 0 15px rgba(0, 123, 255, 0.4); /* Glow effect */
+        opacity: 0; /* Start hidden for animation */
+        transform: scale(0.8); /* Start smaller for animation */
+        transition: opacity 0.6s ease-out, transform 0.6s ease-out; /* Animation */
+    }
+    .bio-image-frame img {
+        width: 100%; /* Makes image fill the frame */
+        height: 100%;
+        object-fit: cover; /* Crops image nicely to fill the circle */
+        display: block;
+    }
+
+    /* Animation classes */
+    .animated.show-image .bio-image-frame {
+        opacity: 1;
+        transform: scale(1);
+    }
+    .animated.show-text h2,
+    .animated.show-text p {
+        opacity: 1;
+        transform: translateY(0);
+    }
+</style>
+
+<div class="bio-container" id="dr-david-bio">
+    <div class="bio-image-frame">
+        <img src="https://i.postimg.cc/j5BH15d0/IMG-6683-2.jpg" alt="Dr. David Etuk">
+    </div>
+    <h2>Dr. David Etuk</h2>
+    <p>
+        Dr. David Etuk is a passionate teacher of the Word who has been following God’s call on his life for 25 years. A graduate of Andrew Wommack’s Charis Bible College, Dr. David believes that not all are called to the ministry of the Church, but God needs His man or woman in every field or career that any secular university has to offer.
+    </p>
+</div>
+
+<script>
+    // Simple JavaScript to trigger the animations when the element is visible
+    document.addEventListener("DOMContentLoaded", function() {
+        const bioSection = document.getElementById('dr-david-bio');
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.querySelector('.bio-image-frame').style.transitionDelay = '0s'; // Image appears first
+                    entry.target.classList.add('animated', 'show-image');
+                    setTimeout(() => {
+                        entry.target.classList.add('show-text');
+                    }, 300); // Small delay before text appears after image
+                    observer.unobserve(entry.target); // Stop observing once animated
+                }
+            });
+        }, { threshold: 0.2 }); // Trigger when 20% of the element is visible
+
+        observer.observe(bioSection);
+    });
+</script>
+
+    <!-- Main Footer -->
+    <footer class="site-footer" id="contact">
+        <div class="footer-content">
+            <ul class="footer-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#program">Program</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#" id="open-contact-form-footer">Contact</a></li>
+            </ul>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/" target="_blank" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+            <div class="contact-info">
+                <p>Missouri Eastern Bible College</p>
+                <p>7750 Maryland Avenue, P.O. Box 11392</p>
+                <p>St. Louis, MO 63105</p>
+                <p>Ph: (314) 915-8552</p>
+            </div>
+        </div>
+        <!-- Google Maps Section -->
+        <section class="map-section">
+            <h3 style="color:var(--text-color); margin-bottom: 1rem;">Find Us on the Map</h3>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.3150539126296!2d-90.34771038465972!3d38.64821687964436!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87df53e82b75a45f%3A0x8d513e9a7852c50e!2s7750%20Maryland%20Ave%2C%20St.%20Louis%2C%20MO%2063105%2C%20USA!5e0!3m2!1sen!2sgh!4v1625405408993!5m2!1sen!2sgh" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+         </section>
+        <p style="margin-top: 2rem;">
+            © 2023 MEBC. All rights reserved.
+            <a href="https://wa.me/1234567890" target="_blank" style="color: #000000; text-decoration: underline; margin-left: 8px;">
+            Developed and managed by ZOE App & Website Development TECH
+            </a>
+        </p>
+    </footer>
+
+    <!-- JavaScript for Modals, Carousels, and Chatbot -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Allow all buttons with href="#" to scroll to top instead of doing nothing
+            document.querySelectorAll('a[href="#"]').forEach(function(link) {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            });
+
+            // General function to handle modal open/close
+            function setupModal(openBtnSelector, modalOverlayId, closeBtnId) {
+                const openBtns = document.querySelectorAll(openBtnSelector);
+                const modalOverlay = document.getElementById(modalOverlayId);
+                const closeBtn = document.getElementById(closeBtnId);
+                
+                if (modalOverlay && closeBtn) {
+                    openBtns.forEach(btn => {
+                        btn.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            modalOverlay.classList.add('active');
+                            document.body.style.overflow = 'hidden';
+                        });
+                    });
+
+                    closeBtn.addEventListener('click', () => {
+                        modalOverlay.classList.remove('active');
+                        document.body.style.overflow = '';
+                    });
+                    
+                    modalOverlay.addEventListener('click', (e) => {
+                        if (e.target === modalOverlay) {
+                            modalOverlay.classList.remove('active');
+                            document.body.style.overflow = '';
+                        }
+                    });
+                }
+            }
+            // Setup for the Contact form modal
+            setupModal('#open-contact-form-footer', 'contact-modal-overlay', 'close-contact-modal');
+            
+            // Setup for the Enrollment form modal
+            setupModal('.open-enrollment-modal', 'enrollment-modal-overlay', 'close-enrollment-modal');
+
+            // Handle Contact Form Submission
+            const contactForm = document.getElementById('contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    console.log('Contact form submitted!');
+                    
+                    const thankYouMessage = document.getElementById('contact-thank-you');
+                    const submitButton = document.getElementById('contact-submit-btn');
+                    
+                    if (thankYouMessage && submitButton) {
+                        thankYouMessage.style.display = 'block';
+                        submitButton.disabled = true;
+                        
+                        setTimeout(() => {
+                            contactForm.reset();
+                            thankYouMessage.style.display = 'none';
+                            submitButton.disabled = false;
+                        }, 3000);
+                    }
+                });
+            }
+
+            // Handle Enrollment Form Submission
+            const enrollmentForm = document.getElementById('enrollment-form');
+            if (enrollmentForm) {
+                enrollmentForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    console.log('Enrollment form submitted!');
+                    
+                    const thankYouMessage = document.getElementById('enrollment-thank-you');
+                    
+                    if (thankYouMessage) {
+                         enrollmentForm.style.display = 'none';
+                         document.getElementById('enrollment-form-title').style.display = 'none';
+                         document.getElementById('enrollment-form-subtitle').style.display = 'none';
+                         thankYouMessage.style.display = 'block';
+                        
+                        setTimeout(() => {
+                            document.getElementById('enrollment-modal-overlay').classList.remove('active');
+                            document.body.style.overflow = '';
+                            enrollmentForm.style.display = 'flex';
+                            document.getElementById('enrollment-form-title').style.display = 'block';
+                            document.getElementById('enrollment-form-subtitle').style.display = 'block';
+                            thankYouMessage.style.display = 'none';
+                            enrollmentForm.reset();
+                        }, 3000);
+                    }
+                });
+            }
+
+            // Hamburger Menu functionality
+            const hamburger = document.querySelector('.hamburger-menu');
+            const navLinks = document.querySelector('.nav-links');
+
+            if (hamburger && navLinks) {
+                hamburger.addEventListener('click', () => {
+                    navLinks.classList.toggle('active');
+                });
+            }
+
+            // Close mobile nav on link click
+            const mobileNavLinks = document.querySelectorAll('.nav-links a');
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navLinks.classList.contains('active')) {
+                        navLinks.classList.remove('active');
+                    }
+                });
+            });
+
+            // Hero Carousel functionality
+            const heroSlides = document.querySelectorAll('.hero-carousel .carousel-slide');
+            const heroPrevBtn = document.querySelector('.hero-carousel .carousel-arrow.prev');
+            const heroNextBtn = document.querySelector('.hero-carousel .carousel-arrow.next');
+            let currentHeroSlide = 0;
+            let heroInterval;
+
+            function showHeroSlide(index) {
+                heroSlides.forEach((slide, i) => {
+                    slide.classList.remove('active');
+                    if (i === index) {
+                        slide.classList.add('active');
+                    }
+                });
+            }
+
+            function nextHeroSlide() {
+                currentHeroSlide = (currentHeroSlide + 1) % heroSlides.length;
+                showHeroSlide(currentHeroSlide);
+            }
+
+            function startHeroCarousel() {
+                heroInterval = setInterval(nextHeroSlide, 5000);
+            }
+
+            function stopHeroCarousel() {
+                clearInterval(heroInterval);
+            }
+
+            if (heroPrevBtn && heroNextBtn) {
+                heroPrevBtn.addEventListener('click', () => {
+                    stopHeroCarousel();
+                    currentHeroSlide = (currentHeroSlide - 1 + heroSlides.length) % heroSlides.length;
+                    showHeroSlide(currentHeroSlide);
+                    startHeroCarousel();
+                });
+
+                heroNextBtn.addEventListener('click', () => {
+                    stopHeroCarousel();
+                    nextHeroSlide();
+                    startHeroCarousel();
+                });
+
+                showHeroSlide(currentHeroSlide);
+                startHeroCarousel();
+            }
+
+            // Testimonial Carousel functionality
+            const testimonialSlides = document.querySelector('.testimonial-slides');
+            const testimonialCards = document.querySelectorAll('.testimonial-slide');
+            const testimonialPrev = document.querySelector('.testimonial-prev');
+            const testimonialNext = document.querySelector('.testimonial-next');
+            let currentTestimonialIndex = 0;
+
+            function updateTestimonialCarousel() {
+                if (testimonialCards.length > 0) {
+                    const slideWidth = testimonialCards[0].offsetWidth;
+                    testimonialSlides.style.transform = `translateX(-${currentTestimonialIndex * slideWidth}px)`;
+                }
+            }
+
+            if (testimonialPrev && testimonialNext) {
+                testimonialNext.addEventListener('click', () => {
+                    currentTestimonialIndex = (currentTestimonialIndex + 1) % testimonialCards.length;
+                    updateTestimonialCarousel();
+                });
+
+                testimonialPrev.addEventListener('click', () => {
+                    currentTestimonialIndex = (currentTestimonialIndex - 1 + testimonialCards.length) % testimonialCards.length;
+                    updateTestimonialCarousel();
+                });
+
+                window.addEventListener('resize', updateTestimonialCarousel);
+                updateTestimonialCarousel(); 
+            }
+
+            // Chatbot functionality
+            const openChatBtn = document.getElementById('open-chat-btn');
+            const closeChatBtn = document.getElementById('close-chat-btn');
+            const chatModal = document.getElementById('chat-modal');
+            const chatBody = document.getElementById('chat-body');
+            const chatInput = document.getElementById('chat-input');
+            const chatSendBtn = document.getElementById('chat-send-btn');
+
+            if (openChatBtn && closeChatBtn && chatModal && chatBody && chatInput && chatSendBtn) {
+                openChatBtn.addEventListener('click', () => {
+                    chatModal.style.display = 'flex';
+                });
+
+                closeChatBtn.addEventListener('click', () => {
+                    chatModal.style.display = 'none';
+                });
+
+                chatSendBtn.addEventListener('click', async () => {
+                    const userMessage = chatInput.value.trim();
+                    if (userMessage === '') return;
+
+                    const userMsgDiv = document.createElement('div');
+                    userMsgDiv.classList.add('message', 'user-message');
+                    userMsgDiv.textContent = userMessage;
+                    chatBody.appendChild(userMsgDiv);
+                    chatInput.value = '';
+                    chatBody.scrollTop = chatBody.scrollHeight;
+
+                    const loadingMessage = document.createElement('div');
+                    loadingMessage.classList.add('message', 'ai-message', 'loading-message');
+                    loadingMessage.textContent = 'Thinking...';
+                    chatBody.appendChild(loadingMessage);
+                    chatBody.scrollTop = chatBody.scrollHeight;
+
+                    try {
+                        const systemPrompt = "You are a friendly and helpful chatbot for a Christian website. Your purpose is to answer user questions about faith, community, and the website's content. Provide encouraging and concise responses. Do not answer questions that are not related to a Christian or religious theme.";
+                        const userQuery = userMessage;
+                        const apiKey = "";
+                        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+                        
+                        const payload = {
+                            contents: [{ parts: [{ text: userQuery }] }],
+                            tools: [{ "google_search": {} }],
+                            systemInstruction: {
+                                parts: [{ text: systemPrompt }]
+                            },
+                        };
+
+                        let response = null;
+                        const maxRetries = 3;
+                        for (let retries = 0; retries < maxRetries; retries++) {
+                            try {
+                                const controller = new AbortController();
+                                const timeoutId = setTimeout(() => controller.abort(), 10000);
+                                response = await fetch(apiUrl, {
+                                    method: 'POST',
+                                    headers: {
+                                        'Content-Type': 'application/json'
+                                    },
+                                    body: JSON.stringify(payload),
+                                    signal: controller.signal
+                                });
+                                clearTimeout(timeoutId);
+                                if (response.status === 429 && retries < maxRetries - 1) {
+                                    const delay = Math.pow(2, retries) * 1000;
+                                    await new Promise(resolve => setTimeout(resolve, delay));
+                                    continue;
+                                }
+                                break;
+                            } catch (error) {
+                                if (error.name === 'AbortError' && retries < maxRetries - 1) {
+                                    const delay = Math.pow(2, retries) * 1000;
+                                    await new Promise(resolve => setTimeout(resolve, delay));
+                                    continue;
+                                }
+                                throw error;
+                            }
+                        }
+                        if (!response) {
+                            throw new Error('Failed to get a response after multiple retries.');
+                        }
+                        
+                        const result = await response.json();
+                        if (result.candidates && result.candidates.length > 0 &&
+                            result.candidates[0].content && result.candidates[0].content.parts &&
+                            result.candidates[0].content.parts.length > 0) {
+                            const aiResponseText = result.candidates[0].content.parts[0].text;
+                            loadingMessage.textContent = aiResponseText;
+                            loadingMessage.classList.remove('loading-message');
+                        } else {
+                            loadingMessage.textContent = "Sorry, I couldn't get a response at this time.";
+                            loadingMessage.classList.remove('loading-message');
+                        }
+                    } catch (error) {
+                        console.error('API call failed:', error);
+                        loadingMessage.textContent = "There was an error processing your request. Please try again.";
+                        loadingMessage.classList.remove('loading-message');
+                    }
+                });
+            }
+
+            // Welcome and Scripture Pop-up Logic
+            function setupWelcomeAndScriptureModals() {
+                const welcomeModal = document.getElementById('welcome-modal-overlay');
+                const closeWelcomeBtn = document.getElementById('close-welcome-modal');
+                const scriptureModal = document.getElementById('scripture-modal-overlay');
+                const closeScriptureBtn = document.getElementById('close-scripture-modal');
+                const copyScriptureBtn = document.getElementById('copy-scripture-btn');
+                const shareScriptureBtn = document.getElementById('share-scripture-btn');
+                const scriptureTextElement = document.getElementById('scripture-text');
+                const copyMessage = document.getElementById('copy-message');
+
+                // Show welcome modal on load
+                if (welcomeModal) {
+                    welcomeModal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }
+
+                // On welcome modal close, show scripture modal
+                if (closeWelcomeBtn) {
+                    closeWelcomeBtn.addEventListener('click', function() {
+                        if (welcomeModal) welcomeModal.classList.remove('active');
+                        if (scriptureModal) scriptureModal.classList.add('active');
+                        document.body.style.overflow = 'hidden';
+                    });
+                }
+
+                // Close scripture modal
+                if (closeScriptureBtn) {
+                    closeScriptureBtn.addEventListener('click', function() {
+                        if (scriptureModal) scriptureModal.classList.remove('active');
+                        document.body.style.overflow = '';
+                    });
+                }
+
+                // Copy scripture to clipboard
+                if (copyScriptureBtn && scriptureTextElement) {
+                    copyScriptureBtn.addEventListener('click', function() {
+                        const textToCopy = `${scriptureTextElement.textContent} ${document.getElementById('scripture-verse').textContent}`;
+                        const tempInput = document.createElement('textarea');
+                        tempInput.value = textToCopy;
+                        document.body.appendChild(tempInput);
+                        tempInput.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempInput);
+
+                        if (copyMessage) {
+                            copyMessage.classList.add('show');
+                            setTimeout(() => {
+                                copyMessage.classList.remove('show');
+                            }, 2000);
+                        }
+                    });
+                }
+
+                // Share functionality
+                if (shareScriptureBtn && scriptureTextElement) {
+                    shareScriptureBtn.addEventListener('click', function() {
+                        const shareData = {
+                            title: 'Daily Scripture from MEBC',
+                            text: `${scriptureTextElement.textContent} ${document.getElementById('scripture-verse').textContent}`,
+                            url: window.location.href,
+                        };
+                        if (navigator.share) {
+                            try {
+                                navigator.share(shareData);
+                            } catch (err) {
+                                // Fallback to clipboard copy
+                                const textToCopy = `${shareData.title}\n${shareData.text}\n${shareData.url}`;
+                                const tempInput = document.createElement('textarea');
+                                tempInput.value = textToCopy;
+                                document.body.appendChild(tempInput);
+                                tempInput.select();
+                                document.execCommand('copy');
+                                document.body.removeChild(tempInput);
+
+                                if (copyMessage) {
+                                    copyMessage.textContent = 'Sharing failed. Copied to clipboard instead.';
+                                    copyMessage.classList.add('show');
+                                    setTimeout(() => {
+                                        copyMessage.classList.remove('show');
+                                    }, 3000);
+                                }
+                            }
+                        } else {
+                            // Fallback for browsers that don't support the Share API
+                            const textToCopy = `${shareData.title}\n${shareData.text}\n${shareData.url}`;
+                            const tempInput = document.createElement('textarea');
+                            tempInput.value = textToCopy;
+                            document.body.appendChild(tempInput);
+                            tempInput.select();
+                            document.execCommand('copy');
+                            document.body.removeChild(tempInput);
+
+                            if (copyMessage) {
+                                copyMessage.textContent = 'Your browser does not support sharing. Copied to clipboard.';
+                                copyMessage.classList.add('show');
+                                setTimeout(() => {
+                                    copyMessage.classList.remove('show');
+                                }, 3000);
+                            }
+                        }
+                    });
+                }
+            }
+            setupWelcomeAndScriptureModals();
+
+            // Copy scripture to clipboard
+            if (copyScriptureBtn && scriptureTextElement) {
+                copyScriptureBtn.addEventListener('click', () => {
+                    const textToCopy = `${scriptureTextElement.textContent} ${document.getElementById('scripture-verse').textContent}`;
+                    
+                    const tempInput = document.createElement('textarea');
+                    tempInput.value = textToCopy;
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(tempInput);
+                    
+                    copyMessage.classList.add('show');
+                    setTimeout(() => {
+                        copyMessage.classList.remove('show');
+                    }, 2000);
+                });
+            }
+
+            // Share functionality
+            if (shareScriptureBtn && scriptureTextElement) {
+                shareScriptureBtn.addEventListener('click', () => {
+                    const shareData = {
+                        title: 'Daily Scripture from MEBC',
+                        text: `${scriptureTextElement.textContent} ${document.getElementById('scripture-verse').textContent}`,
+                        url: window.location.href,
+                    };
+                    if (navigator.share) {
+                        try {
+                            navigator.share(shareData);
+                        } catch (err) {
+                            console.error('Share failed:', err);
+                            // Fallback to clipboard copy
+                            const textToCopy = `${shareData.title}\n${shareData.text}\n${shareData.url}`;
+                            const tempInput = document.createElement('textarea');
+                            tempInput.value = textToCopy;
+                            document.body.appendChild(tempInput);
+                            tempInput.select();
+                            document.execCommand('copy');
+                            document.body.removeChild(tempInput);
+                            
+                            copyMessage.textContent = 'Sharing failed. Copied to clipboard instead.';
+                            copyMessage.classList.add('show');
+                            setTimeout(() => {
+                                copyMessage.classList.remove('show');
+                            }, 3000);
+                        }
+                    } else {
+                      // WARNING: This approach exposes your API key in the client-side code.
+// This is not a recommended security practice for production websites.
+// It should only be used for personal projects or temporary demos.
+const API_KEY = "AIzaSyBbhJO941nZ9Rbg5uM81S5mwUMFOIZSnRU"; // <-- REPLACE WITH YOUR NEW API KEY
+const genAI = new GoogleGenerativeAI(API_KEY);
+const model = genAI.getGenerativeModel({ model: "gemini-pro" });
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Select the necessary DOM elements
+    const chatInput = document.getElementById('chat-input');
+    const chatSendBtn = document.getElementById('chat-send-btn');
+    const chatBody = document.getElementById('chat-body');
+    const chatModal = document.getElementById('chat-modal');
+    const chatCloseBtn = document.getElementById('close-chat-btn');
+
+    // Function to add a message to the chat body
+    function addMessage(text, sender) {
+        const messageDiv = document.createElement('div');
+        messageDiv.classList.add('message', `${sender}-message`);
+        messageDiv.textContent = text;
+        chatBody.appendChild(messageDiv);
+        // Scroll to the bottom of the chat body
+        chatBody.scrollTop = chatBody.scrollHeight;
+    }
+
+    // Function to handle sending a message
+    async function sendMessage() {
+        const userMessage = chatInput.value.trim();
+        if (userMessage === '') return; // Don't send empty messages
+
+        // Display the user's message
+        addMessage(userMessage, 'user');
+        chatInput.value = ''; // Clear the input field
+
+        try {
+            // Call the Gemini API directly from the browser
+            const result = await model.generateContent(userMessage);
+            const response = await result.response;
+            const text = response.text();
+
+            addMessage(text, 'ai');
+
+        } catch (error) {
+            console.error("Error with Gemini API call:", error);
+            addMessage("Sorry, I couldn't get a response from the AI at this time.", 'ai');
+        }
+    }
+
+    // Add event listeners for the send button and the Enter key
+    chatSendBtn.addEventListener('click', sendMessage);
+    chatInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter') {
+            event.preventDefault(); // Prevents a new line in some browsers
+            sendMessage();
+        }
+    });
+
+    // You will need a button to open the chat modal
+    const openChatBtn = document.getElementById('open-chat-btn');
+    if (openChatBtn) {
+        openChatBtn.addEventListener('click', () => {
+            chatModal.style.display = 'block'; // or 'flex' based on your CSS
+        });
+    }
+
+    // Event listener for closing the chat modal
+    chatCloseBtn.addEventListener('click', () => {
+        chatModal.style.display = 'none';
+    });
+});  // Fallback for browsers that don't support the Share API
+                        const textToCopy = `${shareData.title}\n${shareData.text}\n${shareData.url}`;
+                        const tempInput = document.createElement('textarea');
+                        tempInput.value = textToCopy;
+                        document.body.appendChild(tempInput);
+                        tempInput.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(tempInput);
+
+                        copyMessage.textContent = 'Your browser does not support sharing. Copied to clipboard.';
+                        copyMessage.classList.add('show');
+                        setTimeout(() => {
+                            copyMessage.classList.remove('show');
+                        }, 3000);
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
